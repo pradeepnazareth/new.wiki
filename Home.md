@@ -1,1 +1,1 @@
-This is a Wiki for new# 
+Learning purpose only
