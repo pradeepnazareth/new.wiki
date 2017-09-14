@@ -1,1 +1,1 @@
-Welcome to the new wiki!
+This is a Wiki for new# 
